@@ -1,0 +1,99 @@
+site_name: "System: Hunter's Awakening — Wiki"
+site_description: "Guides, tutorials and reference for the System: Hunter's Awakening Minecraft mod (NeoForge 1.21.1)."
+repo_url: https://github.com/Itss-BM/Minecraft-Mod-Wiki
+repo_name: Itss-BM/Minecraft-Mod-Wiki
+edit_uri: edit/main/docs/
+copyright: "A fan-made mod inspired by Solo Leveling. Not affiliated with Minecraft, Mojang or the Solo Leveling rights holders."
+
+theme:
+  name: material
+  logo: assets/system-mark.svg
+  favicon: assets/system-mark.svg
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - scheme: system
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - scheme: default
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to System (dark) mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+extra_css:
+  - assets/system.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - def_list
+  - nl2br
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.keys
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - getting-started/index.md
+      - Installation: getting-started/installation.md
+      - Your First Hour: getting-started/first-hour.md
+      - Controls & Commands: getting-started/controls.md
+  - Tutorials:
+      - tutorials/index.md
+      - The Double Dungeon: tutorials/double-dungeon.md
+      - Daily Quest & Penalty Zone: tutorials/daily-quest.md
+      - Clearing Your First Gate: tutorials/first-gate.md
+      - Job Change & Shadow Army: tutorials/job-change.md
+      - The Demon Castle: tutorials/demon-castle.md
+      - The Jeju Island Raid: tutorials/jeju-island.md
+      - Making Gold: tutorials/making-gold.md
+  - The System:
+      - system/index.md
+      - Status, Level & Stats: system/stats.md
+      - Skills: system/skills.md
+      - Quests & Story: system/quests.md
+      - Titles: system/titles.md
+      - Shop & Inventory: system/shop.md
+  - Hunters:
+      - hunters/index.md
+      - Ranks & the Association: hunters/association.md
+      - Classes: hunters/classes.md
+      - Hunter NPCs: hunters/npcs.md
+      - Parties & Guilds: hunters/parties-guilds.md
+  - Gates & Dungeons:
+      - gates/index.md
+      - Special Dungeons: gates/special.md
+  - Shadow Army: shadows.md
+  - Bestiary: bestiary.md
+  - Items & Blocks: items.md
+  - Reference:
+      - reference/index.md
+      - Config: reference/config.md
+      - FAQ: reference/faq.md

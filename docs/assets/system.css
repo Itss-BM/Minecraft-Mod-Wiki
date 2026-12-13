@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Silkscreen&display=swap");
+
+/* "System" dark scheme: the blue holographic window of the mod */
+[data-md-color-scheme="system"] {
+  color-scheme: dark;
+  --md-hue: 220;
+  --md-default-bg-color: #060d1f;
+  --md-default-bg-color--light: #0b1730;
+  --md-default-fg-color: rgba(226, 240, 255, 0.92);
+  --md-default-fg-color--light: rgba(190, 215, 245, 0.72);
+  --md-default-fg-color--lighter: rgba(190, 215, 245, 0.42);
+  --md-default-fg-color--lightest: rgba(120, 180, 255, 0.14);
+  --md-primary-fg-color: #0a1834;
+  --md-primary-fg-color--light: #12264d;
+  --md-primary-fg-color--dark: #050c1c;
+  --md-primary-bg-color: #e8f6ff;
+  --md-primary-bg-color--light: rgba(232, 246, 255, 0.7);
+  --md-accent-fg-color: #7fd6ff;
+  --md-accent-fg-color--transparent: rgba(94, 200, 255, 0.12);
+  --md-typeset-color: rgba(226, 240, 255, 0.9);
+  --md-typeset-a-color: #6cc9ff;
+  --md-code-bg-color: #0d1c3a;
+  --md-code-fg-color: #cfe8ff;
+  --md-footer-bg-color: #040a18;
+  --md-footer-bg-color--dark: #02060f;
+  --md-typeset-table-color: rgba(120, 180, 255, 0.18);
+  --md-typeset-kbd-color: #12264d;
+  --md-typeset-kbd-accent-color: #2a4a80;
+  --md-typeset-kbd-border-color: #050c1c;
+  --md-admonition-bg-color: #0b1730;
+  --md-admonition-fg-color: rgba(226, 240, 255, 0.9);
+  --md-typeset-mark-color: rgba(94, 200, 255, 0.3);
+  --md-typeset-del-color: rgba(255, 95, 109, 0.3);
+  --md-typeset-ins-color: rgba(111, 211, 139, 0.3);
+  --md-shadow-z1: 0 0 0 1px rgba(94, 200, 255, 0.12);
+}
+[data-md-color-scheme="system"] .md-header,
+[data-md-color-scheme="system"] .md-tabs {
+  background: #07122a;
+  border-bottom: 1px solid rgba(94, 200, 255, 0.25);
+}
+[data-md-color-scheme="system"] .md-typeset kbd { color: #e8f6ff; }
+
+/* Headings in the mod's pixel lettering */
+.md-typeset h1, .md-typeset h2, .md-header__topic:first-child {
+  font-family: "Silkscreen", var(--md-text-font-family), monospace;
+  letter-spacing: 0.02em;
+}
+.md-typeset h1 { font-weight: 400; color: var(--md-accent-fg-color); text-shadow: 0 0 18px rgba(94, 200, 255, 0.35); }
+.md-typeset h2 { font-weight: 400; border-bottom: 1px solid var(--md-default-fg-color--lightest); padding-bottom: 0.2em; }
+
+/* Pixel icons from the mod's textures */
+.icon { width: 32px; height: 32px; image-rendering: pixelated; vertical-align: middle; margin-right: 0.35em; }
+.icon.lg { width: 48px; height: 48px; }
+.md-typeset table:not([class]) td:first-child img.icon { margin-right: 0.5em; }
+
+/* System notification window */
+.system-window {
+  border: 1px solid rgba(94, 200, 255, 0.55);
+  background: linear-gradient(180deg, rgba(20, 60, 120, 0.35), rgba(8, 20, 45, 0.6));
+  box-shadow: 0 0 0 1px rgba(5, 12, 28, 0.9), 0 0 24px rgba(94, 200, 255, 0.15) inset;
+  padding: 0.9em 1.2em;
+  margin: 1.2em 0;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  color: #e8f6ff;
+  text-align: center;
+}
+.system-window .sw-title { font-family: "Silkscreen", monospace; color: #7fd6ff; letter-spacing: 0.1em; display: block; margin-bottom: 0.3em; }
+[data-md-color-scheme="default"] .system-window { background: #0b1730; }
+
+/* Home page */
+.hero { text-align: center; margin: 0.5em 0 1.5em; }
+.hero img { max-width: 560px; width: 100%; image-rendering: pixelated; }
+.hero p { font-size: 1.05rem; color: var(--md-default-fg-color--light); margin-top: 0.8em; }
+.md-typeset .grid.cards > ul > li { border-color: rgba(94, 200, 255, 0.22); }
+.md-typeset .grid.cards > ul > li:hover { border-color: var(--md-accent-fg-color); box-shadow: 0 0 16px rgba(94, 200, 255, 0.18); }
+
+/* Rank badges */
+.rank { display: inline-block; min-width: 1.6em; text-align: center; font-family: "Silkscreen", monospace; font-size: 0.75rem; padding: 0 0.35em; border-radius: 2px; color: #04101f; }
+.rank.e { background: #9aa7b8; } .rank.d { background: #6fd38b; } .rank.c { background: #5ec8ff; }
+.rank.b { background: #b28dff; } .rank.a { background: #ffb347; } .rank.s { background: #ff5f6d; color: #fff; }
+
+/* Visually hidden, still read by screen readers and search */
+.md-typeset h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: 0; }
